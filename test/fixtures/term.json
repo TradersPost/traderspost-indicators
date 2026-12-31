@@ -1,0 +1,600 @@
+{
+ "about": "What the Python program this package was taken from made of the whole daily files of Cboe on 31 December 2026, for the days from 31 August 2026 on: the number of inverted pairs, VIX / VIX3M, and the percent of all earlier days since January 2011 with a lower ratio. The rank needs the whole files, so the tests only check it against a full run by hand.",
+ "days": [
+  {
+   "day": "2026-08-31",
+   "inverted": 0,
+   "state": "stable",
+   "ratio": 0.8511123787792355,
+   "rank": 30.868902439024392
+  },
+  {
+   "day": "2026-09-01",
+   "inverted": 0,
+   "state": "stable",
+   "ratio": 0.8914348063284234,
+   "rank": 54.63550927101855
+  },
+  {
+   "day": "2026-09-02",
+   "inverted": 0,
+   "state": "stable",
+   "ratio": 0.8573040045121263,
+   "rank": 34.91620111731844
+  },
+  {
+   "day": "2026-09-03",
+   "inverted": 0,
+   "state": "stable",
+   "ratio": 0.8220436280137772,
+   "rank": 15.003808073115005
+  },
+  {
+   "day": "2026-09-04",
+   "inverted": 0,
+   "state": "stable",
+   "ratio": 0.825099375354912,
+   "rank": 16.421319796954315
+  },
+  {
+   "day": "2026-09-08",
+   "inverted": 0,
+   "state": "stable",
+   "ratio": 0.8548123980424144,
+   "rank": 33.54478558741436
+  },
+  {
+   "day": "2026-09-09",
+   "inverted": 0,
+   "state": "stable",
+   "ratio": 0.8722840487546369,
+   "rank": 43.734145104008114
+  },
+  {
+   "day": "2026-09-10",
+   "inverted": 0,
+   "state": "stable",
+   "ratio": 0.9042067916877851,
+   "rank": 61.19705807760588
+  },
+  {
+   "day": "2026-09-11",
+   "inverted": 0,
+   "state": "stable",
+   "ratio": 0.8516129032258064,
+   "rank": 31.31338742393509
+  },
+  {
+   "day": "2026-09-14",
+   "inverted": 0,
+   "state": "stable",
+   "ratio": 0.8869294605809129,
+   "rank": 52.19264892268695
+  },
+  {
+   "day": "2026-09-15",
+   "inverted": 1,
+   "state": "caution",
+   "ratio": 0.8884297520661157,
+   "rank": 53.14242270653826
+  },
+  {
+   "day": "2026-09-16",
+   "inverted": 0,
+   "state": "stable",
+   "ratio": 0.8976178408514952,
+   "rank": 57.71472004053712
+  },
+  {
+   "day": "2026-09-17",
+   "inverted": 0,
+   "state": "stable",
+   "ratio": 0.8323450134770889,
+   "rank": 20.010131712259373
+  },
+  {
+   "day": "2026-09-18",
+   "inverted": 0,
+   "state": "stable",
+   "ratio": 0.811951754385965,
+   "rank": 10.711572550012662
+  },
+  {
+   "day": "2026-09-21",
+   "inverted": 0,
+   "state": "stable",
+   "ratio": 0.8224557522123894,
+   "rank": 15.240506329113924
+  },
+  {
+   "day": "2026-09-22",
+   "inverted": 0,
+   "state": "stable",
+   "ratio": 0.8069278818852925,
+   "rank": 9.010377119716527
+  },
+  {
+   "day": "2026-09-23",
+   "inverted": 0,
+   "state": "stable",
+   "ratio": 0.8382109331860851,
+   "rank": 23.102226720647774
+  },
+  {
+   "day": "2026-09-24",
+   "inverted": 0,
+   "state": "stable",
+   "ratio": 0.850244167118828,
+   "rank": 30.356691120667843
+  },
+  {
+   "day": "2026-09-25",
+   "inverted": 0,
+   "state": "stable",
+   "ratio": 0.8293363078639152,
+   "rank": 18.588770864946888
+  },
+  {
+   "day": "2026-09-28",
+   "inverted": 0,
+   "state": "stable",
+   "ratio": 0.8815139879319802,
+   "rank": 49.02654867256637
+  },
+  {
+   "day": "2026-09-29",
+   "inverted": 0,
+   "state": "stable",
+   "ratio": 0.886677722498618,
+   "rank": 51.9969666329626
+  },
+  {
+   "day": "2026-09-30",
+   "inverted": 0,
+   "state": "stable",
+   "ratio": 0.889493739793141,
+   "rank": 53.980288097043214
+  },
+  {
+   "day": "2026-10-01",
+   "inverted": 0,
+   "state": "stable",
+   "ratio": 0.8821313240043058,
+   "rank": 49.39363314805457
+  },
+  {
+   "day": "2026-10-02",
+   "inverted": 0,
+   "state": "stable",
+   "ratio": 0.8500832870627428,
+   "rank": 30.209648901237685
+  },
+  {
+   "day": "2026-10-05",
+   "inverted": 0,
+   "state": "stable",
+   "ratio": 0.8622222222222222,
+   "rank": 37.72727272727273
+  },
+  {
+   "day": "2026-10-06",
+   "inverted": 0,
+   "state": "stable",
+   "ratio": 0.850907029478458,
+   "rank": 30.82554910376168
+  },
+  {
+   "day": "2026-10-07",
+   "inverted": 0,
+   "state": "stable",
+   "ratio": 0.8510158013544019,
+   "rank": 30.89348813730439
+  },
+  {
+   "day": "2026-10-08",
+   "inverted": 0,
+   "state": "stable",
+   "ratio": 0.8523230088495576,
+   "rank": 31.844562200353266
+  },
+  {
+   "day": "2026-10-09",
+   "inverted": 0,
+   "state": "stable",
+   "ratio": 0.8351153629713,
+   "rank": 21.291624621594348
+  },
+  {
+   "day": "2026-10-12",
+   "inverted": 0,
+   "state": "stable",
+   "ratio": 0.8482989403234803,
+   "rank": 29.18032786885246
+  },
+  {
+   "day": "2026-10-13",
+   "inverted": 0,
+   "state": "stable",
+   "ratio": 0.8502227171492204,
+   "rank": 30.358043368633385
+  },
+  {
+   "day": "2026-10-14",
+   "inverted": 0,
+   "state": "stable",
+   "ratio": 0.8978179882916446,
+   "rank": 58.0035291152004
+  },
+  {
+   "day": "2026-10-15",
+   "inverted": 0,
+   "state": "stable",
+   "ratio": 0.8902109248242295,
+   "rank": 54.33467741935484
+  },
+  {
+   "day": "2026-10-16",
+   "inverted": 1,
+   "state": "caution",
+   "ratio": 0.9751219512195122,
+   "rank": 88.08264046359284
+  },
+  {
+   "day": "2026-10-19",
+   "inverted": 0,
+   "state": "stable",
+   "ratio": 0.9408163265306122,
+   "rank": 77.63224181360201
+  },
+  {
+   "day": "2026-10-20",
+   "inverted": 0,
+   "state": "stable",
+   "ratio": 0.9115323854660348,
+   "rank": 64.97104004029211
+  },
+  {
+   "day": "2026-10-21",
+   "inverted": 0,
+   "state": "stable",
+   "ratio": 0.8910256410256411,
+   "rank": 54.7079556898288
+  },
+  {
+   "day": "2026-10-22",
+   "inverted": 0,
+   "state": "stable",
+   "ratio": 0.9458250497017893,
+   "rank": 79.48653410521017
+  },
+  {
+   "day": "2026-10-23",
+   "inverted": 0,
+   "state": "stable",
+   "ratio": 0.94970703125,
+   "rank": 80.72471061902365
+  },
+  {
+   "day": "2026-10-26",
+   "inverted": 0,
+   "state": "stable",
+   "ratio": 0.9222668004012036,
+   "rank": 69.937106918239
+  },
+  {
+   "day": "2026-10-27",
+   "inverted": 0,
+   "state": "stable",
+   "ratio": 0.8952478283086356,
+   "rank": 56.66498993963782
+  },
+  {
+   "day": "2026-10-28",
+   "inverted": 0,
+   "state": "stable",
+   "ratio": 0.8798126951092613,
+   "rank": 47.77470455116922
+  },
+  {
+   "day": "2026-10-29",
+   "inverted": 0,
+   "state": "stable",
+   "ratio": 0.8879710893133711,
+   "rank": 52.94117647058824
+  },
+  {
+   "day": "2026-10-30",
+   "inverted": 0,
+   "state": "stable",
+   "ratio": 0.9345524542829644,
+   "rank": 74.99371701432521
+  },
+  {
+   "day": "2026-11-02",
+   "inverted": 1,
+   "state": "caution",
+   "ratio": 0.9791666666666665,
+   "rank": 89.07035175879398
+  },
+  {
+   "day": "2026-11-03",
+   "inverted": 1,
+   "state": "caution",
+   "ratio": 0.9793135872120357,
+   "rank": 89.14845516201959
+  },
+  {
+   "day": "2026-11-04",
+   "inverted": 0,
+   "state": "stable",
+   "ratio": 0.8835106382978722,
+   "rank": 50.05022601707685
+  },
+  {
+   "day": "2026-11-05",
+   "inverted": 3,
+   "state": "risky",
+   "ratio": 1.10293542074364,
+   "rank": 98.44338438363043
+  },
+  {
+   "day": "2026-11-06",
+   "inverted": 2,
+   "state": "stressed",
+   "ratio": 1.0422764227642276,
+   "rank": 96.6867469879518
+  },
+  {
+   "day": "2026-11-09",
+   "inverted": 0,
+   "state": "stable",
+   "ratio": 0.9553956834532374,
+   "rank": 82.35884567126726
+  },
+  {
+   "day": "2026-11-10",
+   "inverted": 0,
+   "state": "stable",
+   "ratio": 0.9428294573643411,
+   "rank": 78.32413447064727
+  },
+  {
+   "day": "2026-11-11",
+   "inverted": 0,
+   "state": "stable",
+   "ratio": 0.909043659043659,
+   "rank": 63.782292450464006
+  },
+  {
+   "day": "2026-11-12",
+   "inverted": 0,
+   "state": "stable",
+   "ratio": 0.9322033898305085,
+   "rank": 73.84653961885657
+  },
+  {
+   "day": "2026-11-13",
+   "inverted": 0,
+   "state": "stable",
+   "ratio": 0.9359844810863239,
+   "rank": 75.40737026823766
+  },
+  {
+   "day": "2026-11-16",
+   "inverted": 1,
+   "state": "caution",
+   "ratio": 0.9952215464813207,
+   "rank": 91.75438596491227
+  },
+  {
+   "day": "2026-11-17",
+   "inverted": 2,
+   "state": "stressed",
+   "ratio": 1.0192153722978383,
+   "rank": 95.06389376096217
+  },
+  {
+   "day": "2026-11-18",
+   "inverted": 1,
+   "state": "caution",
+   "ratio": 1.0111156854672705,
+   "rank": 93.88777555110221
+  },
+  {
+   "day": "2026-11-19",
+   "inverted": 3,
+   "state": "risky",
+   "ratio": 1.0521642619311875,
+   "rank": 97.32031054345104
+  },
+  {
+   "day": "2026-11-20",
+   "inverted": 3,
+   "state": "risky",
+   "ratio": 1.1599870717517775,
+   "rank": 99.07361041562343
+  },
+  {
+   "day": "2026-11-23",
+   "inverted": 2,
+   "state": "stressed",
+   "ratio": 1.043921568627451,
+   "rank": 96.79599499374217
+  },
+  {
+   "day": "2026-11-24",
+   "inverted": 2,
+   "state": "stressed",
+   "ratio": 1.0349430702787594,
+   "rank": 96.14614614614615
+  },
+  {
+   "day": "2026-11-25",
+   "inverted": 2,
+   "state": "stressed",
+   "ratio": 1.0760745530620008,
+   "rank": 97.99849887415562
+  },
+  {
+   "day": "2026-11-27",
+   "inverted": 1,
+   "state": "caution",
+   "ratio": 0.9974811083123426,
+   "rank": 91.97098549274637
+  },
+  {
+   "day": "2026-11-30",
+   "inverted": 1,
+   "state": "caution",
+   "ratio": 0.9655324790101636,
+   "rank": 85.1712928232058
+  },
+  {
+   "day": "2026-12-01",
+   "inverted": 1,
+   "state": "caution",
+   "ratio": 0.9181905678537053,
+   "rank": 67.975
+  },
+  {
+   "day": "2026-12-02",
+   "inverted": 0,
+   "state": "stable",
+   "ratio": 0.8992592592592593,
+   "rank": 58.43539115221195
+  },
+  {
+   "day": "2026-12-03",
+   "inverted": 0,
+   "state": "stable",
+   "ratio": 0.9089118660758249,
+   "rank": 63.493253373313344
+  },
+  {
+   "day": "2026-12-04",
+   "inverted": 1,
+   "state": "caution",
+   "ratio": 0.961401952085182,
+   "rank": 83.9120659505371
+  },
+  {
+   "day": "2026-12-07",
+   "inverted": 1,
+   "state": "caution",
+   "ratio": 0.977310924369748,
+   "rank": 88.38661338661339
+  },
+  {
+   "day": "2026-12-08",
+   "inverted": 1,
+   "state": "caution",
+   "ratio": 0.9566170026292725,
+   "rank": 82.57178526841447
+  },
+  {
+   "day": "2026-12-09",
+   "inverted": 1,
+   "state": "caution",
+   "ratio": 0.9388586956521741,
+   "rank": 76.18572141787318
+  },
+  {
+   "day": "2026-12-10",
+   "inverted": 2,
+   "state": "stressed",
+   "ratio": 1.0154858691444058,
+   "rank": 94.53456451210381
+  },
+  {
+   "day": "2026-12-11",
+   "inverted": 1,
+   "state": "caution",
+   "ratio": 0.9599504541701074,
+   "rank": 83.43313373253493
+  },
+  {
+   "day": "2026-12-14",
+   "inverted": 1,
+   "state": "caution",
+   "ratio": 0.9820430965682363,
+   "rank": 89.32402095285607
+  },
+  {
+   "day": "2026-12-15",
+   "inverted": 1,
+   "state": "caution",
+   "ratio": 0.9833526906697638,
+   "rank": 89.50124688279301
+  },
+  {
+   "day": "2026-12-16",
+   "inverted": 0,
+   "state": "stable",
+   "ratio": 0.9698082415340676,
+   "rank": 86.36250311642982
+  },
+  {
+   "day": "2026-12-17",
+   "inverted": 0,
+   "state": "stable",
+   "ratio": 0.9259427532939571,
+   "rank": 70.96211365902293
+  },
+  {
+   "day": "2026-12-18",
+   "inverted": 0,
+   "state": "stable",
+   "ratio": 0.8570724494825037,
+   "rank": 34.662347371044106
+  },
+  {
+   "day": "2026-12-21",
+   "inverted": 0,
+   "state": "stable",
+   "ratio": 0.8547008547008547,
+   "rank": 33.30842052815147
+  },
+  {
+   "day": "2026-12-22",
+   "inverted": 0,
+   "state": "stable",
+   "ratio": 0.8618976651763538,
+   "rank": 37.23536737235367
+  },
+  {
+   "day": "2026-12-23",
+   "inverted": 0,
+   "state": "stable",
+   "ratio": 0.8183716075156576,
+   "rank": 13.346613545816732
+  },
+  {
+   "day": "2026-12-24",
+   "inverted": 0,
+   "state": "stable",
+   "ratio": 0.792089791555318,
+   "rank": 4.804580532735873
+  },
+  {
+   "day": "2026-12-28",
+   "inverted": 0,
+   "state": "stable",
+   "ratio": 0.8454794520547945,
+   "rank": 27.3768043802887
+  },
+  {
+   "day": "2026-12-29",
+   "inverted": 0,
+   "state": "stable",
+   "ratio": 0.8428184281842819,
+   "rank": 25.47897486937049
+  },
+  {
+   "day": "2026-12-30",
+   "inverted": 0,
+   "state": "stable",
+   "ratio": 0.8797071129707112,
+   "rank": 47.3134328358209
+  }
+ ]
+}

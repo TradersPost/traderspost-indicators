@@ -1,0 +1,82 @@
+{
+    "name": "@traderspost/indicators",
+    "version": "0.1.0",
+    "description": "Trading indicators for Vela charts and for Node: the expected move from the VIX or the VXN, the VIX term structure, and In Play",
+    "keywords": [
+        "traderspost",
+        "trading",
+        "volatility",
+        "vix",
+        "vxn",
+        "expected-move",
+        "term-structure",
+        "in-play",
+        "relative-volume",
+        "indicators",
+        "vela",
+        "chart"
+    ],
+    "author": "Mik3Christ3ns3n",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/TradersPost/traderspost-indicators.git"
+    },
+    "homepage": "https://github.com/TradersPost/traderspost-indicators#readme",
+    "bugs": "https://github.com/TradersPost/traderspost-indicators/issues",
+    "license": "Apache-2.0",
+    "type": "module",
+    "sideEffects": false,
+    "exports": {
+        ".": {
+            "types": "./dist/index.d.ts",
+            "default": "./dist/index.js"
+        },
+        "./node": {
+            "types": "./dist/node.d.ts",
+            "default": "./dist/node.js"
+        },
+        "./vela": {
+            "types": "./dist/vela.d.ts",
+            "default": "./dist/vela.js"
+        },
+        "./package.json": "./package.json"
+    },
+    "files": [
+        "dist",
+        "src",
+        "CHANGELOG.md"
+    ],
+    "engines": {
+        "node": ">=24"
+    },
+    "publishConfig": {
+        "access": "public"
+    },
+    "scripts": {
+        "build": "tsc -p tsconfig.build.json",
+        "clean": "rm -rf dist",
+        "lint": "biome check .",
+        "format": "biome check --write .",
+        "typecheck": "npm run build && tsc -p tsconfig.json",
+        "test": "vitest run",
+        "test:built": "npm run build && node scripts/try-built.ts",
+        "check": "npm run lint && npm run typecheck && vitest run && node scripts/try-built.ts",
+        "changeset": "changeset"
+    },
+    "peerDependencies": {
+        "@luxalgo/vela": "^0.11.7"
+    },
+    "peerDependenciesMeta": {
+        "@luxalgo/vela": {
+            "optional": true
+        }
+    },
+    "devDependencies": {
+        "@biomejs/biome": "2.6.12",
+        "@changesets/cli": "3.2.0",
+        "@luxalgo/vela": "0.11.7",
+        "@types/node": "26.6.12",
+        "typescript": "7.1.2",
+        "vitest": "5.1.2"
+    }
+}
