@@ -297,8 +297,8 @@ The apps of TradersPost are made to be changed, and three of them draw a Vela ch
 [`@traderspost/chart`](https://github.com/TradersPost/traderspost-app-kit/tree/main/packages/chart), a part of the
 [TradersPost App Kit](https://github.com/TradersPost/traderspost-app-kit):
 
-| App                                                                                     | What it is                            | The indicators                                                                  |
-| --------------------------------------------------------------------------------------- | ------------------------------------- | ------------------------------------------------------------------------------- |
+| App                                                                                   | What it is                            | The indicators                                                                  |
+| ------------------------------------------------------------------------------------- | ------------------------------------- | ------------------------------------------------------------------------------- |
 | [traderspost-chart-app](https://github.com/TradersPost/traderspost-chart-app)         | A chart with an order form            | Tried, as below                                                                 |
 | [traderspost-scalping-app](https://github.com/TradersPost/traderspost-scalping-app)   | One-tap trading next to a live chart  | Tried, as below                                                                 |
 | [traderspost-backtest-app](https://github.com/TradersPost/traderspost-backtest-app)   | A strategy on past prices, on a chart | Its chart has no list of indicators. Add one from code, with `addTo`. Not tried |
