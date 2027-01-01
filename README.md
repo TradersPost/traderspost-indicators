@@ -25,7 +25,7 @@ So the package has three parts, by where each one runs:
 
 ![The expected move as a band on a chart of SPY, with In Play and the VIX term structure in panes below it. The prices are invented](docs/chart-demo.png)
 
-_The three of them in the [chart demo](https://github.com/TradersPost/traderspost-chart-demo) of TradersPost, on its invented prices. The closes of
+_The three of them in the [Chart app](https://github.com/TradersPost/traderspost-chart-app) of TradersPost, on its invented prices. The closes of
 the VIX are real._
 
 ```bash
@@ -293,16 +293,16 @@ other ones. In Play needs none of this: it only uses bars.
 
 ## In a TradersPost app
 
-The demo apps of TradersPost are made to be changed, and three of them draw a Vela chart with `TradingChart` of
+The apps of TradersPost are made to be changed, and three of them draw a Vela chart with `TradingChart` of
 [`@traderspost/chart`](https://github.com/TradersPost/traderspost-app-kit/tree/main/packages/chart), a part of the
 [TradersPost App Kit](https://github.com/TradersPost/traderspost-app-kit):
 
-| App                                                                                     | What it is                            | The indicators                                                                  |
-| --------------------------------------------------------------------------------------- | ------------------------------------- | ------------------------------------------------------------------------------- |
-| [traderspost-chart-demo](https://github.com/TradersPost/traderspost-chart-demo)         | A chart with an order form            | Tried, as below                                                                 |
-| [traderspost-scalping-demo](https://github.com/TradersPost/traderspost-scalping-demo)   | One-tap trading next to a live chart  | Tried, as below                                                                 |
-| [traderspost-backtest-demo](https://github.com/TradersPost/traderspost-backtest-demo)   | A strategy on past prices, on a chart | Its chart has no list of indicators. Add one from code, with `addTo`. Not tried |
-| [traderspost-analytics-demo](https://github.com/TradersPost/traderspost-analytics-demo) | Results, a calendar and every trade   | It has no chart. Only the calculations are of use there                         |
+| App                                                                                   | What it is                            | The indicators                                                                  |
+| ------------------------------------------------------------------------------------- | ------------------------------------- | ------------------------------------------------------------------------------- |
+| [traderspost-chart-app](https://github.com/TradersPost/traderspost-chart-app)         | A chart with an order form            | Tried, as below                                                                 |
+| [traderspost-scalping-app](https://github.com/TradersPost/traderspost-scalping-app)   | One-tap trading next to a live chart  | Tried, as below                                                                 |
+| [traderspost-backtest-app](https://github.com/TradersPost/traderspost-backtest-app)   | A strategy on past prices, on a chart | Its chart has no list of indicators. Add one from code, with `addTo`. Not tried |
+| [traderspost-analytics-app](https://github.com/TradersPost/traderspost-analytics-app) | Results, a calendar and every trade   | It has no chart. Only the calculations are of use there                         |
 
 Get one of them and run it as its README says (`npm ci`, then `npm run demo` for invented accounts and prices). Then there are three steps.
 
@@ -503,12 +503,12 @@ For all of them:
 - **The chart:** the indicator is tested with Vela's own list of indicators and a pretend chart. It was also run by hand in Chromium with Vela
   0.11.7, on stored bars of 1, 5 and 30 minutes, where the lines and the names were where they should be. No test here opens a browser. It was
   not tried in a workspace of Vela, with bars that arrive live, or in a replay, and its settings were changed from code, not in the dialog.
-- **With the TradersPost App Kit:** tried once by hand, on 31 December 2026, in the chart demo with `@traderspost/chart` 0.8.0, on the invented
+- **With the TradersPost App Kit:** tried once by hand, on 31 December 2026, in the Chart app with `@traderspost/chart` 0.8.0, on the invented
   prices of `npm run demo`: SPY with the VIX on bars of 5 and 15 minutes, the three names in the list of indicators, the settings behind the gear,
   and the band of the VXN added to the same chart. The panes of the term structure and of In Play were added from the list on SPY with bars of
-  5 minutes and on MNQ with bars of 1 minute, and both drew, In Play with earlier bars from the feed of the demo. `Indicators` and
-  `closesPlugin` were tried the same day in the chart demo and in the scalping demo, where the three were added from the list and the closes
-  were only asked for then. Not tried: the settings of the two panes in the dialog, the backtest demo, real prices, a replay, and several
+  5 minutes and on MNQ with bars of 1 minute, and both drew, In Play with earlier bars from the feed of the app. `Indicators` and
+  `closesPlugin` were tried the same day in the Chart app and in the Scalping app, where the three were added from the list and the closes
+  were only asked for then. Not tried: the settings of the two panes in the dialog, the Backtest app, real prices, a replay, and several
   charts side by side. No test here runs an app of the kit.
 - **The download:** the files of the VIX, the VXN, the VVIX and the four others of the term structure were downloaded once, on 31 December 2026,
   and read without a fault. Cboe can change
